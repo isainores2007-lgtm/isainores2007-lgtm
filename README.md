@@ -1,18 +1,15 @@
 ![Professional profile banner](assets/banner.png)
 
-# Giancarlo Isaí Nores Zapata
-
-**Junior Software Developer | Full Stack Developer | Exploring Artificial Intelligence**
-
-*Aprender, crear, evolucionar.*
-
 ## About me
 
-I'm a Junior Software Developer and a Software Engineering with Artificial Intelligence student at SENATI, Peru.
+I'm a Junior Software Developer currently studying
+Software Engineering with Artificial Intelligence at SENATI, Peru.
 
-I have professional experience in business software development, system modernization, process automation, software architecture, and team coordination as a Scrum Master.
+I have professional experience in business software development,
+system modernization, process automation, and team coordination.
 
-My goal is to combine software engineering with artificial intelligence to build intelligent applications that solve real business problems.
+My current focus is software architecture and the development
+of intelligent applications.
 
 ## Technical skills
 
