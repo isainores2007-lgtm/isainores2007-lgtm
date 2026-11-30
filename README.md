@@ -1,3 +1,4 @@
+![Professional profile banner](assets/banner.png)
 
 # Giancarlo Isaí Nores Zapata
 
