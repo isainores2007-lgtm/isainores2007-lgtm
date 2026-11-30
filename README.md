@@ -44,6 +44,19 @@ of intelligent applications.
 
 Professional projects are listed for reference. Proprietary source code and confidential business information are not publicly available.
 
+## Personal and academic projects
+
+| Project | Technologies | Status |
+|---|---|---|
+| Nazareno Finance System | React, NestJS, TypeScript, Prisma, SQL Server | In development |
+| Wedding Invitation System | PHP, Laravel, Blade, Tailwind CSS, MySQL, Docker | Initial version completed; improvements planned |
+| [Web Development Practice](https://github.com/isainores2007-lgtm/web-development-practice) | HTML, CSS, JavaScript, Git | Completed |
+
+Some personal projects are maintained in private
+repositories to protect sensitive information.
+Public demonstrations and technical case studies
+are planned for future portfolio updates.
+
 ## Currently learning
 
 My main area of professional development is Artificial Intelligence.
