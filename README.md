@@ -1,4 +1,4 @@
-![Professional profile banner](assets/banner.png)
+![Professional profile banner](assets/banner.jpeg)
 
 ## About me
 
